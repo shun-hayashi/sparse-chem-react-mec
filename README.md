@@ -2,7 +2,7 @@
 [![DOI](https://img.shields.io/badge/DOI-10.1039%2FD5DD00293A-blue)](https://doi.org/10.1039/D5DD00293A)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15259062.svg)](https://doi.org/10.5281/zenodo.15259062)
 <br>cite as:
-Shun Hayashi, Digital Discovery, 2025, Accepted Manuscript, https://doi.org/10.1039/D5DD00293A
+Shun Hayashi, Digital Discovery, 2025, 4, 3092–3097, https://doi.org/10.1039/D5DD00293A
 
 ### Requirements
 - python: 3.11.6
